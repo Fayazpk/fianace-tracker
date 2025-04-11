@@ -15,7 +15,7 @@ gem "bootsnap", require: false
 gem "kamal", require: false
 gem "thruster", require: false
 gem "dotenv-rails"
-gem "redis", "~> 4.0"
+gem "redis", "~> 5.4"
 gem "sidekiq"
 
 group :development, :test do
