@@ -1,0 +1,13 @@
+<h1>Recent Transactions</h1>
+<%= link_to "Add Transaction", new_transaction_path %>
+<ul>
+<% @transactions.each do |transaction| %>
+    <li>
+    <%= transaction.raw_material.name %> - $<%= transaction.amount %>
+    (Company: <%= transaction.raw_material.company %>, <%=transaction.transaction_date %>)
+    </li>
+    <%end %>
+    </ul>
+    <% if notice %>
+    <p><%= notice %></p>
+    <%end %>
